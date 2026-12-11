@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.222.0](https://github.com/PascaleBeier/blade-lucide-icons/compare/v3.221.0...v3.222.0) (2026-12-11)
+
+
+### Features
+
+* **icons:** sync Lucide to 1.90.0 ([ca96e70](https://github.com/PascaleBeier/blade-lucide-icons/commit/ca96e70fcf79dee3efb706434abdd2322c67a13f))
+
 ## [3.221.0](https://github.com/PascaleBeier/blade-lucide-icons/compare/v3.220.0...v3.221.0) (2026-12-08)
 
 
